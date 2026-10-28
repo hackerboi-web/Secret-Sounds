@@ -1,0 +1,8 @@
+[
+  { "name": "secret-sounds",   "dataDir": "data" },
+  { "name": "secret-sounds-2", "token": "" },
+  { "name": "secret-sounds-3", "token": "" },
+  { "name": "secret-sounds-4", "token": "" },
+  { "name": "secret-sounds-5", "token": "" }
+]
+
