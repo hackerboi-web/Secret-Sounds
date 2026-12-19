@@ -1,12 +1,6 @@
 <div align="center">
 
-# Beatra Discord Music Bot - Public Version
-
-![GitHub Stars](https://img.shields.io/github/stars/umutxyp/musicbot?style=social)
-![GitHub Forks](https://img.shields.io/github/forks/umutxyp/musicbot?style=social)
-![GitHub License](https://img.shields.io/github/license/umutxyp/musicbot)
-
-[Invite the public Beatra bot](https://discord.com/oauth2/authorize?client_id=774043716797071371&permissions=277028620608&scope=applications.commands%20bot) • [Beatra Web Dashboard](https://beatra.app) • [Codeshare](https://codeshare.me)
+# Music Bots - Fast And Reliable
 
 A fast Discord music bot for YouTube, Spotify, SoundCloud and direct links, with a clean button panel.
 You only need **Node.js** and a **bot token**: everything else is installed and checked automatically.
